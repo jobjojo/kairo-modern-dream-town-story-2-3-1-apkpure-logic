@@ -1,0 +1,35 @@
+namespace ecs;
+
+public enum EventType
+{
+	PlaceMapChip = 0,
+	PlaceMapChips = 1,
+	CameraTouchDown = 2,
+	CameraTouchDrag = 3,
+	CameraTouchClick = 4,
+	CursorEnterLand = 5,
+	CursorLeaveLand = 6,
+	ChangeMapChip = 7,
+	ChangeMapChips = 8,
+	TouchEvent = 9,
+	PlaceLand = 10,
+	ButtonTouch = 11,
+	Construction = 12,
+	CursorCellChange = 13,
+	CellChange = 14,
+	Damage = 15,
+	Dropoff = 16,
+	TownhallTouch = 17,
+	TownCreate = 18,
+	DestructMapChips = 19,
+	ReplaceMapChips = 20,
+	BuildingEquip = 21,
+	CameraTouchPinch = 22,
+	ScreenOrientate = 23,
+	CameraTouchMove = 24,
+	ShopLevelUp = 25,
+	BuildingBonus = 26,
+	DestructedMapChips = 27,
+	JobChange = 28,
+	AddHuman = 29
+}
